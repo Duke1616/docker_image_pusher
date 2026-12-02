@@ -1,4 +1,4 @@
-clickhouse/clickhouse-server:26.11.7.10
+clickhouse/clickhouse-server:26.11
 # golang:1.27.4-bookworm
 # node:24-bookworm-slim
 # ghcr.io/guomonth/dsh-isolated-runtime:latest
