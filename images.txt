@@ -1,4 +1,8 @@
-nginx:1.31.11-alpine
+kindest/node:v1.30.4
+laravelphp/zeropod-installer:v0.13.0
+laravelphp/zeropod-manager:v0.13.0
+laravelphp/zeropod-criu:v4.2.1
+# nginx:1.31.11-alpine
 # tailscale/alpine-base:3.22
 # clickhouse/clickhouse-server:26.11
 # golang:1.27.4-bookworm
