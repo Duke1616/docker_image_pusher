@@ -1,4 +1,5 @@
-tailscale/alpine-base:3.22
+nginx:1.31.11-alpine
+# tailscale/alpine-base:3.22
 # clickhouse/clickhouse-server:26.11
 # golang:1.27.4-bookworm
 # node:24-bookworm-slim
