@@ -1,7 +1,7 @@
 kindest/node:v1.37.0
-docker.io/laravelphp/zeropod-manager:v0.13.0
-docker.io/laravelphp/zeropod-installer:v0.13.0
-docker.io/laravelphp/zeropod-criu:v4.2.1
+laravelphp/zeropod-manager:v0.13.0
+laravelphp/zeropod-installer:v0.13.0
+laravelphp/zeropod-criu:v4.2.1
 # nginx:1.31.11-alpine
 # tailscale/alpine-base:3.22
 # clickhouse/clickhouse-server:26.11
